@@ -7,7 +7,7 @@
 
 <script>
     export default {
-        name: "HomeComponent"
+        name: "HomeComponent",
     }
 </script>
 
